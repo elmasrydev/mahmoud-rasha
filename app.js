@@ -105,7 +105,7 @@
   // ---- اختيار الستايل للعميل: ?preview ----
   if (Q.has('preview')) {
     const nav = document.createElement('nav'); nav.className = 'pick'; nav.setAttribute('aria-label', 'الستايل');
-    [['burgundy', 'نبيتي'], ['sage', 'زيتوني'], ['midnight', 'ليلي']].forEach(([k, l]) => {
+    [['burgundy', 'نبيتي'], ['sage', 'زيتوني'], ['midnight', 'ليلي'], ['gold', 'دهبي']].forEach(([k, l]) => {
       const a = document.createElement('a'); a.href = '?preview&v=' + k; a.textContent = l; if (k === theme) a.setAttribute('aria-current', 'page'); nav.append(a);
     });
     document.body.append(nav);

@@ -3,6 +3,7 @@
 [data-theme=burgundy]{--ink:#541422;--soft:#7d4a4d;--bg:#4b0f1d;--a:url(assets/burgundy/corner.webp);--s:url(assets/burgundy/side.webp);--d:url(assets/burgundy/divider.webp);--seal:url(assets/burgundy/seal.webp);--pap:url(assets/burgundy/paper.webp);--lin:url(assets/burgundy/liner.webp);--tex:url(assets/burgundy/bg.webp)}
 [data-theme=sage]{--ink:#36452d;--soft:#5f6b52;--bg:#5d6d4f;--a:url(assets/sage/corner.webp);--s:url(assets/sage/side.webp);--d:url(assets/sage/divider.webp);--seal:url(assets/sage/seal.webp);--pap:url(assets/sage/paper.webp);--lin:url(assets/sage/liner.webp);--tex:url(assets/sage/bg.webp)}
 [data-theme=midnight]{--ink:#14284d;--soft:#4b5b7b;--bg:#101f3c;--a:url(assets/midnight/corner.webp);--s:url(assets/midnight/side.webp);--d:url(assets/midnight/divider.webp);--seal:url(assets/midnight/seal.webp);--pap:url(assets/midnight/paper.webp);--lin:url(assets/midnight/liner.webp);--tex:url(assets/midnight/bg.webp)}
+[data-theme=gold]{--ink:#53370f;--soft:#7a5c33;--bg:#dfc08a;--gold:#a2701f;--a:url(assets/gold/corner.webp);--s:url(assets/gold/side.webp);--d:url(assets/gold/divider.webp);--seal:url(assets/gold/seal.webp);--pap:url(assets/gold/paper.webp);--lin:url(assets/gold/liner.webp);--tex:url(assets/gold/bg.webp)}
 *{box-sizing:border-box;margin:0}
 [hidden]{display:none!important}
 html{background:var(--bg);-webkit-text-size-adjust:100%}
@@ -104,4 +105,7 @@ textarea{min-height:88px;resize:vertical}
 .pick{position:fixed;z-index:40;top:10px;left:50%;transform:translateX(-50%);display:flex;gap:8px;background:#fffaf0f2;padding:6px 10px;border-radius:99px;box-shadow:0 3px 14px #0005;white-space:nowrap}
 .pick a{color:#3a2a20;text-decoration:none;font-size:15px;padding:3px 12px;border-radius:99px}.pick a[aria-current]{background:#3a2a20;color:#fff}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .9s,transform .9s}.rv.in{opacity:1;transform:none}
+[data-theme=gold] .on-dark,[data-theme=gold] .close .names{color:#432a08}
+[data-theme=gold] .close .amp{color:#7c1524}
+[data-theme=gold] .liner{box-shadow:inset 0 20px 70px #8a5a1a88}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.open-btn span{animation:none}}

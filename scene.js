@@ -1,10 +1,11 @@
 // المشهد المشترك بين الصفحة والريل: الظرف + الكارت
 (function () {
-  const THEMES = ['burgundy', 'sage', 'midnight'];
+  const THEMES = ['burgundy', 'sage', 'midnight', 'gold'];
   const ARCH = {
     burgundy: 'M0,38C0,30 4,27 10,26C10,18 18,13 28,13C32,4 42,0 50,0C58,0 68,4 72,13C82,13 90,18 90,26C96,27 100,30 100,38L100,162C100,170 96,173 90,174C90,182 82,187 72,187C68,196 58,200 50,200C42,200 32,196 28,187C18,187 10,182 10,174C4,173 0,170 0,162Z',
     sage: 'M0,46C0,16 22,0 50,0C78,0 100,16 100,46L100,154C100,184 78,200 50,200C22,200 0,184 0,154Z',
     midnight: 'M0,48C0,31 13,23 29,16C40,11 46,7 50,0C54,7 60,11 71,16C87,23 100,31 100,48L100,194Q100,200 94,200L6,200Q0,200 0,194Z',
+    gold: 'M0,50C0,20 22,0 50,0C78,0 100,20 100,50L100,194Q100,200 94,200L6,200Q0,200 0,194Z',
   };
   const clamp = (x) => Math.min(1, Math.max(0, x));
   const seg = (p, a, b) => clamp((p - a) / (b - a));
@@ -69,7 +70,7 @@
     }
     for (let i = 0; i < 26; i++) {
       const sp = 8 + R(i, 5) * 16, y = h - ((R(i, 6) * h + t * sp) % (h + 20)) + 10, x = R(i, 7) * w + Math.sin(t * .5 + i) * 12;
-      g.globalAlpha = .2 + .5 * Math.abs(Math.sin(t * .9 + i * 2)); g.fillStyle = '#e9c67e';
+      g.globalAlpha = .2 + .5 * Math.abs(Math.sin(t * .9 + i * 2)); g.fillStyle = theme === 'gold' ? '#fffbe8' : '#e9c67e';
       g.beginPath(); g.arc(x, y, .7 + R(i, 8) * 1.5, 0, 7); g.fill();
     }
   }
