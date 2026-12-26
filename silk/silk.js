@@ -79,7 +79,7 @@
 
   // ---- التسلسل بالثواني من لحظة الضغط ----
   const END = 9.6, el = {}; ['.f-t', '.seal', '.pocket', '.shade', '.bow', '.knot', '.txt', '.r .loop', '.r .tail', '.l .loop', '.l .tail'].forEach((s) => { el[s] = $(s); });
-  const words = $$('.txt>*');
+  const words = $$('.txt>*'), lag = .9 / Math.max(1, words.length - 1);
   function render(t) {
     const lift = ios(seg(t, .35, 2.5)), drop = io(seg(t, 1.5, 3.5));
     el['.f-t'].style.transform = `perspective(1300px) rotateX(${(lift * 112).toFixed(2)}deg)`;
@@ -99,7 +99,7 @@
     const o = ios(seg(t, 5.85, 8.1)), kn = seg(t, 5.5, 6.15);
     el['.knot'].style.transform = `translate(-50%,-50%) scale(${(1 - .55 * ios(kn)).toFixed(3)})`; el['.knot'].style.opacity = 1 - seg(kn, .45, 1);
     cloth(t, o, 1 - seg(o, .86, 1)); cv.style.visibility = el['.bow'].style.visibility = o >= 1 ? 'hidden' : 'visible';
-    words.forEach((e, i) => { const x = out(seg(t, 7.5 + i * .17, 8.7 + i * .17)); e.style.opacity = x.toFixed(3); e.style.filter = x < 1 ? `blur(${((1 - x) * 5).toFixed(2)}px)` : 'none'; });
+    words.forEach((e, i) => { const x = out(seg(t, 7.5 + i * lag, 8.7 + i * lag)); e.style.opacity = x.toFixed(3); e.style.filter = x < 1 ? `blur(${((1 - x) * 5).toFixed(2)}px)` : 'none'; });
   }
   window.renderSilk = render; window.SILK_END = END;
   render(0);
