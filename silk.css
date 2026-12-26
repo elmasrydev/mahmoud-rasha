@@ -1,6 +1,4 @@
-@import url('../style.css?3');
-[data-theme=champagne]{--ink:#4d3412;--cink:#4d3412;--soft:#7a5f38;--gold:#96692a;--gold2:#c79c55;--bg:#efe2c6;--satin:#ecd5a6;--cloth:#f0e2c4;--paper:#fdf8ee;--band:#7d5c2c;--bandt:#fff3da;--env:url(assets/champagne/env.webp);--card:url(assets/champagne/card.webp);--loop:url(assets/champagne/loop.webp);--tail:url(assets/champagne/tail.webp);--knot:url(assets/champagne/knot.webp);--pearl:url(assets/champagne/pearl.webp);--cur:url(assets/champagne/curtain.webp);--seal:url(assets/champagne/seal.webp)}
-[data-theme=pearl]{--ink:#43303f;--cink:#43303f;--soft:#755f70;--gold:#8a6a79;--gold2:#b797a6;--bg:#e4d8de;--satin:#dccbd3;--cloth:#e1d5da;--paper:#faf6f9;--band:#6f6781;--bandt:#fbf4f8;--env:url(assets/pearl/env.webp);--card:url(assets/pearl/card.webp);--loop:url(assets/pearl/loop.webp);--tail:url(assets/pearl/tail.webp);--knot:url(assets/pearl/knot.webp);--pearl:url(assets/pearl/pearl.webp);--cur:url(assets/pearl/curtain.webp);--seal:url(assets/pearl/seal.webp)}
+@import url('style.css?5');
 [data-theme=wine]{--ink:#541422;--cink:#fbe9cf;--soft:#7d4a4d;--gold:#9d6e2b;--gold2:#d9b068;--bg:#611827;--satin:#8a2a3f;--cloth:#611827;--paper:#fbf3e6;--band:#3a0c17;--bandt:#fbe9cf;--env:url(assets/wine/env.webp);--card:url(assets/wine/card.webp);--loop:url(assets/wine/loop.webp);--tail:url(assets/wine/tail.webp);--knot:url(assets/wine/knot.webp);--pearl:url(assets/wine/pearl.webp);--cur:url(assets/wine/curtain.webp);--seal:url(assets/wine/seal.webp)}
 main{background:var(--paper)}
 body.locked main>.stage{display:block}

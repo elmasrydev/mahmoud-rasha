@@ -1,11 +1,11 @@
 // نسخة الحرير: ظرف ← قماش ساتان بفيونكة ← الفيونكة تتفك ← القماش يتشق ← الكارت
 (function () {
   const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
-  const root = document.documentElement, theme = root.dataset.theme, Q = new URLSearchParams(location.search);
+  const root = document.documentElement, theme = root.dataset.theme;
   const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
   const clamp = (x) => Math.min(1, Math.max(0, x)), seg = (t, a, b) => clamp((t - a) / (b - a));
   const io = (x) => (x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2), ios = (x) => x * x * (3 - 2 * x), out = (x) => 1 - Math.pow(1 - x, 3);
-  const COLORS = { champagne: [.93, .83, .64], pearl: [.86, .79, .825], wine: [.56, .165, .25] };
+  const COLORS = { wine: [.56, .165, .25] };
 
   // ---- أجنحة الظرف ----
   function poly(before, a, tip, b, after, r) {
@@ -141,10 +141,4 @@
   };
   sc.onpointerup = sc.onpointercancel = () => { prev = null; };
   $('#rev').onclick = reveal;
-
-  if (Q.has('preview')) {
-    const nav = document.createElement('nav'); nav.className = 'pick'; nav.setAttribute('aria-label', 'الستايل');
-    [['champagne', 'دهبي'], ['pearl', 'لؤلؤي'], ['wine', 'نبيتي']].forEach(([k, l]) => { const a = document.createElement('a'); a.href = '?preview&v=' + k; a.textContent = l; if (k === theme) a.setAttribute('aria-current', 'page'); nav.append(a); });
-    document.body.append(nav);
-  }
 })();
