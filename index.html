@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="burgundy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>محمود & رشا | دعوة عقد قران</title>
+<meta name="description" content="بكل الحب والسعادة ندعوكم لحضور عقد قران محمود & رشا، الجمعة 22 يناير 2027">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="محمود & رشا | دعوة عقد قران">
+<meta property="og:description" content="الجمعة 22 يناير 2027، مسجد الشرطة – الشيخ زايد">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://elmasrydev.github.io/mahmoud-rasha/assets/og.jpg">
+<link rel="icon" href="assets/burgundy/seal.webp">
+<script src="config.js"></script>
+<script>
+(function(){var v=new URLSearchParams(location.search).get('v');document.documentElement.dataset.theme=['burgundy','sage','midnight'].indexOf(v)>=0?v:INVITE.theme})()
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<main>
+  <section class="hero" id="hero"></section>
+
+  <section class="sheet rv">
+    <p class="bism">بسم الله الرحمن الرحيم</p>
+    <p class="verse">﴿وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنْفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا﴾</p>
+    <p>بداية حكاية جديدة…<br>ووعد بحياة نتشارك فيها كل التفاصيل الحلوة.</p>
+    <div class="div"></div>
+    <p>بكل الحب والسعادة،</p>
+    <p class="fam">عائلتا العويسي والشرنوبي</p>
+    <p>تتشرفان بدعوتكم لحضور عقد قران</p>
+    <p class="names">محمود<span class="amp">&amp;</span>رشا</p>
+    <div class="when"><b>الجمعة 22 يناير 2027</b>من الساعة 6:00 مساءً<br>إلى الساعة 7:00 مساءً</div>
+  </section>
+
+  <section class="on-dark rv">
+    <h2>باقي على الفرحة</h2>
+    <div class="cd" id="cd" role="timer"><div><b>–</b><small>يوم</small></div><div><b>–</b><small>ساعة</small></div><div><b>–</b><small>دقيقة</small></div><div><b>–</b><small>ثانية</small></div></div>
+  </section>
+
+  <section class="sheet rv">
+    <svg class="mosque" viewBox="0 0 210 120" aria-hidden="true"><path d="M8 116H202M50 116V74H160V116M66 74C62 48 84 42 105 24C126 42 148 48 144 74M105 24V13M109 5a5.500 5.500 0 1 0 1 8a4.500 4.500 0 1 1-1-8M22 116V44H36V116M18 44H40M24 44V30H34V44M23 30Q24 21 29 14Q34 21 35 30M174 116V44H188V116M170 44H192M176 44V30H186V44M175 30Q176 21 181 14Q186 21 187 30M92 116V98Q92 88 105 80Q118 88 118 98V116M62 104V95Q62 90 69 86Q76 90 76 95V104ZM134 104V95Q134 90 141 86Q148 90 148 95V104Z"/></svg>
+    <h2>المكان</h2>
+    <p style="font-size:22px;margin-bottom:16px">مسجد الشرطة – الشيخ زايد</p>
+    <a class="btn" id="map" target="_blank" rel="noopener">افتح اللوكيشن على الخريطة</a>
+  </section>
+
+  <section class="sheet rv" id="rsvp">
+    <h2>تأكيد الحضور</h2>
+    <p>وجودكم يكمّل فرحتنا</p>
+    <form id="form" novalidate>
+      <div class="choice" role="radiogroup" aria-label="هل ستحضر؟">
+        <button type="button" role="radio" aria-checked="false" data-a="yes">هحضر بإذن الله</button>
+        <button type="button" role="radio" aria-checked="false" data-a="no">مش هقدر أحضر</button>
+      </div>
+      <div id="more" hidden>
+        <label for="name">الاسم</label>
+        <input id="name" autocomplete="name" maxlength="80" placeholder="اسمك بالكامل">
+        <div id="gBox">
+          <label for="guests">جاي معاك كام فرد؟</label>
+          <div class="step"><button type="button" data-d="1" aria-label="زوّد فرد">+</button><input id="guests" inputmode="numeric" value="0"><button type="button" data-d="-1" aria-label="قلّل فرد">−</button></div>
+          <p class="hint" id="total" aria-live="polite"></p>
+        </div>
+        <div id="nBox">
+          <label for="note">رسالة لمحمود ورشا (اختياري)</label>
+          <textarea id="note" maxlength="500"></textarea>
+        </div>
+        <p class="err" id="err" role="alert"></p>
+        <button class="btn send" id="send">إرسال</button>
+      </div>
+    </form>
+    <div class="done" id="done" hidden tabindex="-1">
+      <div class="div"></div>
+      <h3 id="dT"></h3><p id="dP"></p>
+      <p class="demo" id="demo" hidden>نسخة معاينة: الرد لم يُسجَّل</p>
+      <div id="cal"><a class="btn" id="gcal" target="_blank" rel="noopener">أضف إلى Google Calendar</a><a class="btn ghost" href="assets/invite.ics">تقويم آيفون / Apple</a></div>
+      <button type="button" class="link" id="again">تعديل الرد</button>
+    </div>
+  </section>
+
+  <section class="on-dark close rv">
+    <p>لم تكن صُدفة…<br>بل كان دعاءً واستجابة. ❤️</p>
+    <p class="names">محمود<span class="amp">&amp;</span>رشا</p>
+    <div class="spray"></div><div class="spray"></div>
+  </section>
+</main>
+<button class="mus" id="mus" hidden aria-label="تشغيل أو إيقاف الأغنية"><svg viewBox="0 0 24 24"><path/></svg></button>
+<audio id="song" src="assets/song.mp3" loop preload="auto"></audio>
+<script src="scene.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
