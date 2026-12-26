@@ -8,7 +8,7 @@
   const hero = $('#hero');
   hero.innerHTML = Scene.HTML + '<button class="open-btn" id="open" aria-label="افتح الدعوة"><span>اضغط على الختم لفتح الدعوة</span></button>';
   hero.querySelector('.card-in').innerHTML = `<p class="bism">بسم الله الرحمن الرحيم</p><p class="occ gold">عقد قران</p>
-    <h1 class="names">محمود<span class="amp">&amp;</span>رشا</h1><p class="date">الجمعة 22 يناير 2027</p><p class="down">اسحب لأعلى لتفاصيل الدعوة</p>`;
+    <h1 class="names"><span class="m">محمود</span><span class="amp">&amp;</span>رشا</h1><p class="date">الجمعة 22 يناير 2027</p><p class="down">اسحب لأعلى لتفاصيل الدعوة</p>`;
   Scene.mount(hero, theme); Scene.setEnvelope(hero, 0);
   const cv = hero.querySelector('.dust');
   let seen = true;
